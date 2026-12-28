@@ -49,6 +49,7 @@ Whether you're a beginner, seasoned designer, or creative technologist, this lis
 - [UX Archive](https://uxarchive.com/) – Mobile UX flow collection.
 - [Mobbin](https://mobbin.com/) – UI patterns from real apps.
 - [Collect UI](http://collectui.com/) – Daily UI inspiration.
+- [UI Design Audit MCP](https://github.com/R7lab/ui-design-audit-mcp) – Zero-dependency offline MCP server for WCAG 2.1 contrast, design token extraction, and UI/UX audits.
 
 ## Design Systems
 
